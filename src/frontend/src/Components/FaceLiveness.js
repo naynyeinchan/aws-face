@@ -2,13 +2,14 @@ import React from "react";
 import { useEffect } from "react";
 import { Loader } from '@aws-amplify/ui-react';
 import '@aws-amplify/ui-react/styles.css';
-import { FaceLivenessDetector } from '@aws-amplify/ui-react-liveness';
+import { FaceLivenessDetector } from './react-liveness/FaceLivenessDetector.mjs';
+// import { FaceLivenessDetector } from '@aws-amplify/ui-react-liveness';
 
 
 function FaceLiveness({faceLivenessAnalysis}) {
     const [loading, setLoading] = React.useState(true);
     const [sessionId, setSessionId] = React.useState(null)
-   
+
 
     const endpoint = process.env.REACT_APP_ENV_API_URL ? process.env.REACT_APP_ENV_API_URL : ''
 
