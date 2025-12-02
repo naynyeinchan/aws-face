@@ -28,6 +28,14 @@
   color: #61dafb;
 }
 
+.amplify-select__wrapper {
+  border-radius: var(--amplify-components-fieldcontrol-border-radius) !important;
+}
+
+.amplify-liveness-start-screen-camera-select__label, .amplify-liveness-toast--primary {
+  background-color: transparent !important;
+}
+
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);
